@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MI Analysis by RJ — The ultimate Mumbai Indians encyclopedia. Complete stats, squads, iconic matches, player profiles and more." />
+  <meta name="keywords" content="Mumbai Indians, IPL, MI Analysis, Rohit Sharma, Jasprit Bumrah, Lasith Malinga, Cricket Stats" />
+  <meta property="og:title" content="MI Analysis by RJ | Mumbai Indians Encyclopedia" />
+  <meta property="og:description" content="The most comprehensive Mumbai Indians fan site — stats, squads, iconic matches, records and more." />
+  <title>MI Analysis by RJ | Mumbai Indians Encyclopedia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ LOADER ══════════════════════════════════════════════ -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <img src="https://documents.iplt20.com/ipl/MI/Logos/Logooutline/MIoutline.png" alt="MI Logo" id="loader-img" onerror="this.style.display='none';document.getElementById('loader-text-logo').style.display='flex'"/>
+      </div>
+      <div id="loader-text-logo" class="loader-text-logo" style="display:none">
+        <span class="loader-mi">MI</span>
+      </div>
+      <div class="loader-bar">
+        <div class="loader-bar-fill"></div>
+      </div>
+      <p class="loader-caption">Loading MI Analysis...</p>
+    </div>
+  </div>
+
+  <!-- ══ NAVBAR ══════════════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-logo-wrap">
+        <span class="nav-logo-text">MI</span>
+      </div>
+      <div class="nav-brand-text">
+        <span class="nav-title">MI Analysis</span>
+        <span class="nav-sub">by RJ</span>
+      </div>
+    </div>
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#trophies" class="nav-link" data-section="trophies">Trophies</a>
+      <a href="#players" class="nav-link" data-section="players">Players</a>
+      <a href="#stats" class="nav-link" data-section="stats">Stats</a>
+      <a href="#seasons" class="nav-link" data-section="seasons">Seasons</a>
+      <a href="#squads" class="nav-link" data-section="squads">Squads</a>
+      <a href="#matches" class="nav-link" data-section="matches">Matches</a>
+      <a href="#records" class="nav-link" data-section="records">Records</a>
+      <a href="#stadium" class="nav-link" data-section="stadium">Stadium</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ══ HERO ════════════════════════════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-particles" id="heroParticles"></div>
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>🏏 IPL's Most Successful Franchise</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-mi">MI</span>
+        <span class="hero-title-analysis"> Analysis</span>
+      </h1>
+      <p class="hero-subtitle">by <strong>RJ</strong></p>
+      <p class="hero-tagline">The Complete Mumbai Indians Encyclopedia</p>
+      <p class="hero-desc">Explore the legacy of the <strong>5-time IPL Champions</strong> — iconic players, legendary matches, season-by-season records, and the complete history of India's most beloved cricket franchise.</p>
+      <div class="hero-stats-row">
+        <div class="hero-stat">
+          <span class="hero-stat-value" data-target="5">0</span>
+          <span class="hero-stat-label">IPL Titles</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value" data-target="17">0</span>
+          <span class="hero-stat-label">Seasons Played</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value" data-target="115">0</span>
+          <span class="hero-stat-label">Total Wins</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value" data-target="5879">0</span>
+          <span class="hero-stat-label">Rohit's Runs</span>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <a href="#players" class="btn btn-primary">Explore Players</a>
+        <a href="#stats" class="btn btn-outline">View Stats</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+    <!-- Copyright badge -->
+    <div class="hero-copyright">© Raj Designing | MI Analysis by RJ</div>
+  </section>
+
+  <!-- ══ ABOUT ═══════════════════════════════════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">The Franchise</span>
+        <h2 class="section-title">About Mumbai Indians</h2>
+        <p class="section-desc">India's most successful cricket franchise — a legacy forged in blue and gold</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-info-card">
+          <div class="about-logo-display">
+            <div class="about-logo-circle">
+              <span class="about-logo-mi">MI</span>
+            </div>
+          </div>
+          <div class="about-text">
+            <p id="about-bio"></p>
+          </div>
+          <div class="about-quick-facts" id="aboutFacts"></div>
+        </div>
+        <div class="about-trophy-display">
+          <h3>Trophy Cabinet</h3>
+          <div class="trophy-icons">
+            <div class="trophy-big">🏆🏆🏆🏆🏆</div>
+            <p class="trophy-label">5x IPL Champions</p>
+            <div class="title-years" id="titleYears"></div>
+          </div>
+          <div class="achievement-chips" id="achievementChips"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ OWNERSHIP ═══════════════════════════════════════════ -->
+  <section id="ownership" class="section ownership-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Leadership</span>
+        <h2 class="section-title">Ownership & Management</h2>
+        <p class="section-desc">The visionaries behind Mumbai Indians' unmatched success</p>
+      </div>
+      <div class="ownership-grid" id="ownershipGrid"></div>
+      <div class="management-grid" id="managementGrid"></div>
+      <div class="ownership-footer">
+        <p>© <strong>Raj Designing</strong> — All data and design rights reserved. MI Analysis is an independent fan reference platform.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TROPHIES ════════════════════════════════════════════ -->
+  <section id="trophies" class="section trophies-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Champions</span>
+        <h2 class="section-title">Trophy Cabinet</h2>
+        <p class="section-desc">Five unforgettable nights when Mumbai Indians conquered the IPL</p>
+      </div>
+      <div class="trophies-grid" id="trophiesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ══ PLAYERS ═════════════════════════════════════════════ -->
+  <section id="players" class="section players-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">The Paltan</span>
+        <h2 class="section-title">Player Profiles</h2>
+        <p class="section-desc">Legends, heroes, and match-winners who made MI great</p>
+      </div>
+      <div class="player-filter-bar">
+        <button class="filter-btn active" id="filterAll" data-filter="all">All Players</button>
+        <button class="filter-btn" data-filter="legend">MI Legends</button>
+        <button class="filter-btn" data-filter="current">Current Squad</button>
+      </div>
+      <div class="players-grid" id="playersGrid"></div>
+    </div>
+  </section>
+
+  <!-- ══ PLAYER MODAL ════════════════════════════════════════ -->
+  <div class="modal-overlay" id="playerModal">
+    <div class="player-modal" id="playerModalContent">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- ══ STATS ═══════════════════════════════════════════════ -->
+  <section id="stats" class="section stats-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Analytics</span>
+        <h2 class="section-title">All-Time Statistics</h2>
+        <p class="section-desc">Complete career records for every Mumbai Indians player</p>
+      </div>
+      <div class="stats-tabs">
+        <button class="stats-tab active" data-tab="runs" id="tabRuns">🏏 Top Run-scorers</button>
+        <button class="stats-tab" data-tab="wickets" id="tabWickets">🎯 Top Wicket-takers</button>
+        <button class="stats-tab" data-tab="sixes" id="tabSixes">⚡ Six Hitters</button>
+        <button class="stats-tab" data-tab="fours" id="tabFours">🔥 Four Hitters</button>
+      </div>
+      <div class="stats-table-wrap" id="statsTableWrap"></div>
+    </div>
+  </section>
+
+  <!-- ══ SEASONS ═════════════════════════════════════════════ -->
+  <section id="seasons" class="section seasons-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Season by Season</span>
+        <h2 class="section-title">Season Records</h2>
+        <p class="section-desc">MI's complete journey from 2008 to 2024 — every season captured</p>
+      </div>
+      <div class="season-select-bar">
+        <label for="seasonSelect">Select Season:</label>
+        <select id="seasonSelect" class="season-select">
+          <option value="all">All Seasons</option>
+        </select>
+      </div>
+      <div class="seasons-grid" id="seasonsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ══ SQUADS ══════════════════════════════════════════════ -->
+  <section id="squads" class="section squads-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Team Selection</span>
+        <h2 class="section-title">Squads by Season</h2>
+        <p class="section-desc">Every MI squad from 2008 to 2024</p>
+      </div>
+      <div class="squad-year-tabs" id="squadYearTabs"></div>
+      <div class="squad-display" id="squadDisplay"></div>
+    </div>
+  </section>
+
+  <!-- ══ ICONIC MATCHES ══════════════════════════════════════ -->
+  <section id="matches" class="section matches-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Greatest Moments</span>
+        <h2 class="section-title">Iconic Matches</h2>
+        <p class="section-desc">The matches that defined Mumbai Indians' legacy</p>
+      </div>
+      <div class="match-filter-row">
+        <button class="match-filter-btn active" data-mfilter="all">All Matches</button>
+        <button class="match-filter-btn" data-mfilter="final">IPL Finals</button>
+        <button class="match-filter-btn" data-mfilter="thriller">Thrillers</button>
+        <button class="match-filter-btn" data-mfilter="record">Record Breakers</button>
+        <button class="match-filter-btn" data-mfilter="milestone">Milestones</button>
+      </div>
+      <div class="matches-grid" id="matchesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ══ RECORDS ═════════════════════════════════════════════ -->
+  <section id="records" class="section records-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hall of Records</span>
+        <h2 class="section-title">MI Records</h2>
+        <p class="section-desc">Historic benchmarks set by the Mumbai Indians</p>
+      </div>
+      <div class="records-tabs">
+        <button class="rec-tab active" data-rtab="batting">🏏 Batting Records</button>
+        <button class="rec-tab" data-rtab="bowling">🎯 Bowling Records</button>
+        <button class="rec-tab" data-rtab="team">🏆 Team Records</button>
+      </div>
+      <div class="records-grid" id="recordsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ══ FUN FACTS ═══════════════════════════════════════════ -->
+  <section id="funfacts" class="section facts-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Did You Know?</span>
+        <h2 class="section-title">Fun Facts & Trivia</h2>
+        <p class="section-desc">Fascinating nuggets from MI's glorious history</p>
+      </div>
+      <div class="facts-grid" id="factsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ══ STADIUM ═════════════════════════════════════════════ -->
+  <section id="stadium" class="section stadium-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Fortress</span>
+        <h2 class="section-title">Wankhede Stadium</h2>
+        <p class="section-desc">Mumbai Indians' iconic home — where legends are made</p>
+      </div>
+      <div class="stadium-layout" id="stadiumLayout"></div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span>MI</span>
+        </div>
+        <div>
+          <h3>MI Analysis</h3>
+          <p>by <strong>RJ</strong></p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#about">About MI</a>
+          <a href="#players">Players</a>
+          <a href="#stats">Statistics</a>
+          <a href="#trophies">Trophies</a>
+        </div>
+        <div class="footer-col">
+          <h4>Data</h4>
+          <a href="#seasons">Seasons</a>
+          <a href="#squads">Squads</a>
+          <a href="#matches">Matches</a>
+          <a href="#records">Records</a>
+        </div>
+        <div class="footer-col">
+          <h4>More</h4>
+          <a href="#funfacts">Fun Facts</a>
+          <a href="#stadium">Stadium</a>
+          <a href="#ownership">Ownership</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>© <strong>Raj Designing</strong> 2024. All Rights Reserved. Design & Data by RJ.</p>
+        <p class="footer-disclaimer">MI Analysis is an independent fan reference platform and is not officially affiliated with Mumbai Indians or the Board of Control for Cricket in India (BCCI). All statistical data is for informational purposes only.</p>
+        <p class="footer-credit">Crafted with ❤️ for the Paltan | <strong>MI Analysis by RJ</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══ BACK TO TOP ═════════════════════════════════════════ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
